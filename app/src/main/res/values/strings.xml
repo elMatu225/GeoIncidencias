@@ -1,0 +1,212 @@
+<resources>
+
+    <!-- Aplicación -->
+    <string name="app_name">GeoIncidencias</string>
+    <string name="subtitulo_app">Gestión de incidencias del centro</string>
+
+    <!-- Acciones generales -->
+    <string name="cancelar">Cancelar</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+    <string name="guardando">Guardando...</string>
+
+    <!-- Campos de las incidencias -->
+    <string name="titulo">Título</string>
+    <string name="descripcion">Descripción</string>
+    <string name="categoria">Categoría</string>
+    <string name="prioridad">Prioridad</string>
+    <string name="estado">Estado</string>
+    <string name="fecha">Fecha</string>
+
+    <!-- Campos obligatorios -->
+    <string name="titulo_obligatorio">Título *</string>
+    <string name="descripcion_obligatoria">Descripción *</string>
+    <string name="categoria_obligatoria">Categoría *</string>
+
+    <!-- Categorías -->
+    <string name="categoria_informatica">Informática</string>
+    <string name="categoria_limpieza">Limpieza</string>
+    <string name="categoria_mantenimiento">Mantenimiento</string>
+    <string name="categoria_electricidad">Electricidad</string>
+    <string name="categoria_mobiliario">Mobiliario</string>
+    <string name="categoria_seguridad">Seguridad</string>
+    <string name="categoria_otros">Otros</string>
+
+    <!-- Prioridades -->
+    <string name="prioridad_normal">Normal</string>
+    <string name="prioridad_urgente">Urgente</string>
+
+    <!-- Estados -->
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_en_proceso">En proceso</string>
+    <string name="estado_resuelta">Resuelta</string>
+
+    <!-- Filtros -->
+    <string name="todas">Todas</string>
+    <string name="todos">Todos</string>
+    <string name="limpiar_filtros">Limpiar filtros</string>
+    <string name="contador_incidencias">Incidencias: %1$d de %2$d</string>
+    <string name="sin_incidencias">No hay incidencias registradas.</string>
+    <string name="sin_coincidencias">No hay incidencias que coincidan con los filtros.</string>
+
+    <!-- Creación, edición y eliminación -->
+    <string name="nueva_incidencia">Nueva incidencia</string>
+    <string name="editar_incidencia">Editar incidencia</string>
+    <string name="eliminar_incidencia">Eliminar incidencia</string>
+    <string name="guardar_incidencia">Guardar incidencia</string>
+    <string name="confirmar_eliminacion">¿Estás seguro de que deseas eliminar la incidencia «%1$s»?\n\nEsta acción no se puede deshacer.</string>
+
+    <!-- Información de las tarjetas -->
+    <string name="detalle_categoria">Categoría: %1$s</string>
+    <string name="detalle_prioridad">Prioridad: %1$s</string>
+    <string name="detalle_estado">Estado: %1$s</string>
+    <string name="detalle_fecha">Fecha: %1$s</string>
+
+    <!-- Mensajes de operaciones -->
+    <string name="incidencia_guardada">Incidencia guardada correctamente</string>
+    <string name="incidencia_actualizada">Incidencia actualizada correctamente</string>
+    <string name="incidencia_eliminada">Incidencia eliminada correctamente</string>
+    <string name="error_guardar">Error al guardar la incidencia o su fotografía</string>
+    <string name="error_eliminar">Error al eliminar la incidencia</string>
+    <string name="error_cargar">Error al cargar la incidencia</string>
+    <string name="incidencia_no_encontrada">No se ha encontrado la incidencia</string>
+
+    <!-- Fotografías -->
+    <string name="fotografia_incidencia">Fotografía de la incidencia</string>
+    <string name="fotografia_ampliada">Fotografía ampliada</string>
+    <string name="ampliar_fotografia">Ampliar fotografía de la incidencia</string>
+    <string name="sin_fotografia">No hay ninguna fotografía seleccionada</string>
+    <string name="hacer_foto">Hacer foto</string>
+    <string name="galeria">Galería</string>
+    <string name="quitar_fotografia">Quitar fotografía</string>
+    <string name="error_fotografia">No se ha podido cargar la fotografía</string>
+    <string name="error_camara">No se ha podido abrir la cámara</string>
+    <string name="permiso_camara">Debes permitir el acceso a la cámara para hacer fotografías</string>
+
+    <!-- Validaciones -->
+    <string name="error_titulo_vacio">El título es obligatorio</string>
+    <string name="error_titulo_minimo">El título debe tener al menos %1$d caracteres</string>
+    <string name="error_titulo_maximo">El título no puede superar los %1$d caracteres</string>
+    <string name="error_descripcion_vacia">La descripción es obligatoria</string>
+    <string name="error_descripcion_minima">La descripción debe tener al menos %1$d caracteres</string>
+    <string name="error_descripcion_maxima">La descripción no puede superar los %1$d caracteres</string>
+    <string name="error_categoria">Debes seleccionar una categoría</string>
+    <string name="revisar_formulario">Revisa los campos del formulario</string>
+    <string name="contador_caracteres">%1$d/%2$d</string>
+
+    <!-- Cancelación del formulario -->
+    <string name="descartar_cambios">Descartar cambios</string>
+    <string name="confirmar_cancelacion">Tienes cambios sin guardar. ¿Estás seguro de que quieres salir?</string>
+    <string name="descartar">Descartar</string>
+    <string name="seguir_editando">Seguir editando</string>
+
+    <!-- Diseño de la pantalla principal -->
+    <string name="resumen_general">Resumen general</string>
+    <string name="total_incidencias">Total</string>
+    <string name="incidencias_urgentes">Urgentes</string>
+    <string name="incidencias_resueltas">Resueltas</string>
+    <string name="filtros">Filtros</string>
+    <string name="filtros_activos">Activos</string>
+    <string name="expandir_filtros">Expandir filtros</string>
+    <string name="contraer_filtros">Contraer filtros</string>
+    <string name="incidencias_registradas">Incidencias registradas</string>
+    <string name="contador_listado">Incidencias: %1$d de %2$d</string>
+
+    <!-- Diseño del formulario de incidencias -->
+
+    <string name="informacion_general">Información general</string>
+    <string name="prioridad_y_estado">Prioridad y estado</string>
+    <string name="evidencia_fotografica">Evidencia fotográfica</string>
+    <string name="volver">Volver</string>
+
+    <!-- Geolocalización -->
+
+    <string name="permiso_ubicacion_denegado">No se ha concedido el permiso de ubicación.</string>
+    <string name="ubicacion_desactivada">Activa la ubicación del dispositivo e inténtalo de nuevo.</string>
+    <string name="error_obtener_ubicacion">No se ha podido obtener la ubicación.</string>
+    <string name="ubicacion_obtenida">Ubicación obtenida correctamente.</string>
+
+    <!-- Sección de geolocalización -->
+
+    <string name="ubicacion_incidencia">Ubicación de la incidencia</string>
+    <string name="sin_ubicacion">Sin ubicación registrada</string>
+    <string name="descripcion_sin_ubicacion">Obtén la ubicación actual del dispositivo.</string>
+
+    <string name="obtener_ubicacion">Obtener ubicación actual</string>
+    <string name="actualizar_ubicacion">Actualizar ubicación</string>
+    <string name="quitar_ubicacion">Quitar ubicación</string>
+    <string name="obteniendo_ubicacion">Obteniendo ubicación...</string>
+    <string name="ubicacion_registrada">Ubicación registrada</string>
+
+    <string name="latitud">Latitud</string>
+    <string name="longitud">Longitud</string>
+    <string name="altitud">Altitud</string>
+    <string name="precision_horizontal">Precisión horizontal</string>
+    <string name="fecha_ubicacion">Fecha de captura</string>
+
+    <string name="dato_no_disponible">No disponible</string>
+
+    <string name="formato_coordenada">%1$.6f°</string>
+    <string name="formato_altitud">%1$.1f m</string>
+    <string name="formato_precision">± %1$.1f m</string>
+
+    <string name="consultar_coordenadas">Consultar coordenadas</string>
+    <string name="ocultar_detalles_ubicacion">Ocultar detalles</string>
+
+    <!-- Visualización de incidencias. -->
+    <string name="vista_listado">Listado</string>
+    <string name="vista_mapa">Mapa</string>
+    <string name="sin_incidencias_geolocalizadas">No hay incidencias con ubicación registrada.</string>
+
+    <!-- Interacción con las incidencias del mapa. -->
+    <string name="ver_en_mapa">Ver en el mapa</string>
+    <string name="cerrar_detalles">Cerrar detalles</string>
+
+    <!-- Estado de conexión del mapa. -->
+    <string name="mapa_sin_conexion">Sin conexión a Internet</string>
+    <string name="mapa_sin_conexion_descripcion">Es posible que algunas zonas del mapa no estén disponibles.</string>
+    <string name="comprobar_conexion">Comprobar conexión</string>
+
+    <!-- Sensor de iluminación ambiental. -->
+    <string name="iluminacion_ambiental">Iluminación ambiental</string>
+
+    <string name="iluminacion_baja">Iluminación baja</string>
+    <string name="iluminacion_normal">Iluminación normal</string>
+    <string name="iluminacion_alta">Iluminación alta</string>
+
+    <string name="sensor_iluminacion_no_disponible">Sensor no disponible</string>
+
+    <string name="descripcion_sensor_iluminacion_no_disponible">Este dispositivo no dispone de un sensor de iluminación.</string>
+
+    <string name="sensor_iluminacion_activo">Sensor activo</string>
+
+    <string name="lectura_tiempo_real">Lectura en tiempo real</string>
+
+    <string name="esperando_lectura_iluminacion">Esperando lectura del sensor…</string>
+
+    <string name="formato_lux">%1$.1f lx</string>
+
+    <!-- Errores y estados del sensor de iluminación. -->
+
+    <string name="error_iniciar_sensor_iluminacion">Error al iniciar el sensor</string>
+
+    <string name="descripcion_error_sensor_iluminacion">No se ha podido iniciar el sensor de iluminación.</string>
+
+    <string name="sin_lecturas_iluminacion">No se han recibido lecturas</string>
+
+    <string name="descripcion_sin_lecturas_iluminacion">El sensor no ha proporcionado ninguna medición.</string>
+
+    <string name="sensor_iluminacion_detenido">Sensor detenido</string>
+
+    <!-- Acelerómetro. -->
+
+    <string name="agitar_cambiar_prioridad">Agita el dispositivo para cambiar la prioridad.</string>
+
+    <string name="acelerometro_no_disponible">Acelerómetro no disponible o inactivo.</string>
+
+    <string name="prioridad_cambiada_normal">Prioridad cambiada a normal.</string>
+
+    <string name="prioridad_cambiada_urgente">Prioridad cambiada a urgente.</string>
+
+</resources>

@@ -1,0 +1,212 @@
+<resources>
+
+    <!-- Application -->
+    <string name="app_name">GeoIncidencias</string>
+    <string name="subtitulo_app">School incident management</string>
+
+    <!-- General actions -->
+    <string name="cancelar">Cancel</string>
+    <string name="cerrar">Close</string>
+    <string name="eliminar">Delete</string>
+    <string name="guardar_cambios">Save changes</string>
+    <string name="guardando">Saving...</string>
+
+    <!-- Incident fields -->
+    <string name="titulo">Title</string>
+    <string name="descripcion">Description</string>
+    <string name="categoria">Category</string>
+    <string name="prioridad">Priority</string>
+    <string name="estado">Status</string>
+    <string name="fecha">Date</string>
+
+    <!-- Required fields -->
+    <string name="titulo_obligatorio">Title *</string>
+    <string name="descripcion_obligatoria">Description *</string>
+    <string name="categoria_obligatoria">Category *</string>
+
+    <!-- Categories -->
+    <string name="categoria_informatica">IT</string>
+    <string name="categoria_limpieza">Cleaning</string>
+    <string name="categoria_mantenimiento">Maintenance</string>
+    <string name="categoria_electricidad">Electrical</string>
+    <string name="categoria_mobiliario">Furniture</string>
+    <string name="categoria_seguridad">Safety</string>
+    <string name="categoria_otros">Other</string>
+
+    <!-- Priorities -->
+    <string name="prioridad_normal">Normal</string>
+    <string name="prioridad_urgente">Urgent</string>
+
+    <!-- Status -->
+    <string name="estado_pendiente">Pending</string>
+    <string name="estado_en_proceso">In progress</string>
+    <string name="estado_resuelta">Resolved</string>
+
+    <!-- Filters -->
+    <string name="todas">All</string>
+    <string name="todos">All</string>
+    <string name="limpiar_filtros">Clear filters</string>
+    <string name="contador_incidencias">Incidents: %1$d of %2$d</string>
+    <string name="sin_incidencias">No incidents registered.</string>
+    <string name="sin_coincidencias">No incidents match the filters.</string>
+
+    <!-- Creation, editing and deletion -->
+    <string name="nueva_incidencia">New incident</string>
+    <string name="editar_incidencia">Edit incident</string>
+    <string name="eliminar_incidencia">Delete incident</string>
+    <string name="guardar_incidencia">Save incident</string>
+    <string name="confirmar_eliminacion">Are you sure you want to delete the incident “%1$s”?\n\nThis action cannot be undone.</string>
+
+    <!-- Card information -->
+    <string name="detalle_categoria">Category: %1$s</string>
+    <string name="detalle_prioridad">Priority: %1$s</string>
+    <string name="detalle_estado">Status: %1$s</string>
+    <string name="detalle_fecha">Date: %1$s</string>
+
+    <!-- Operation messages -->
+    <string name="incidencia_guardada">Incident saved successfully</string>
+    <string name="incidencia_actualizada">Incident updated successfully</string>
+    <string name="incidencia_eliminada">Incident deleted successfully</string>
+    <string name="error_guardar">Error saving the incident or its photograph</string>
+    <string name="error_eliminar">Error deleting the incident</string>
+    <string name="error_cargar">Error loading the incident</string>
+    <string name="incidencia_no_encontrada">Incident not found</string>
+
+    <!-- Photographs -->
+    <string name="fotografia_incidencia">Incident photograph</string>
+    <string name="fotografia_ampliada">Enlarged photograph</string>
+    <string name="ampliar_fotografia">Enlarge incident photograph</string>
+    <string name="sin_fotografia">No photograph selected</string>
+    <string name="hacer_foto">Take photo</string>
+    <string name="galeria">Gallery</string>
+    <string name="quitar_fotografia">Remove photograph</string>
+    <string name="error_fotografia">Unable to load the photograph</string>
+    <string name="error_camara">Unable to open the camera</string>
+    <string name="permiso_camara">Camera access is required to take photographs</string>
+
+    <!-- Validation -->
+    <string name="error_titulo_vacio">Title is required</string>
+    <string name="error_titulo_minimo">Title must contain at least %1$d characters</string>
+    <string name="error_titulo_maximo">Title cannot exceed %1$d characters</string>
+    <string name="error_descripcion_vacia">Description is required</string>
+    <string name="error_descripcion_minima">Description must contain at least %1$d characters</string>
+    <string name="error_descripcion_maxima">Description cannot exceed %1$d characters</string>
+    <string name="error_categoria">You must select a category</string>
+    <string name="revisar_formulario">Check the form fields</string>
+    <string name="contador_caracteres">%1$d/%2$d</string>
+
+    <!-- Form cancellation -->
+    <string name="descartar_cambios">Discard changes</string>
+    <string name="confirmar_cancelacion">You have unsaved changes. Are you sure you want to leave?</string>
+    <string name="descartar">Discard</string>
+    <string name="seguir_editando">Continue editing</string>
+
+    <!-- Main screen design -->
+    <string name="resumen_general">Overview</string>
+    <string name="total_incidencias">Total</string>
+    <string name="incidencias_urgentes">Urgent</string>
+    <string name="incidencias_resueltas">Resolved</string>
+    <string name="filtros">Filters</string>
+    <string name="filtros_activos">Active</string>
+    <string name="expandir_filtros">Expand filters</string>
+    <string name="contraer_filtros">Collapse filters</string>
+    <string name="incidencias_registradas">Registered incidents</string>
+    <string name="contador_listado">Incidents: %1$d of %2$d</string>
+
+    <!-- Incident form design -->
+
+    <string name="informacion_general">General information</string>
+    <string name="prioridad_y_estado">Priority and status</string>
+    <string name="evidencia_fotografica">Photographic evidence</string>
+    <string name="volver">Go back</string>
+
+    <!-- Geolocation -->
+
+    <string name="permiso_ubicacion_denegado">Location permission was not granted.</string>
+    <string name="ubicacion_desactivada">Enable device location and try again.</string>
+    <string name="error_obtener_ubicacion">Unable to obtain the location.</string>
+    <string name="ubicacion_obtenida">Location obtained successfully.</string>
+
+    <!-- Geolocation section -->
+
+    <string name="ubicacion_incidencia">Incident location</string>
+    <string name="sin_ubicacion">No location recorded</string>
+    <string name="descripcion_sin_ubicacion">Get the current device location.</string>
+
+    <string name="obtener_ubicacion">Get current location</string>
+    <string name="actualizar_ubicacion">Update location</string>
+    <string name="quitar_ubicacion">Remove location</string>
+    <string name="obteniendo_ubicacion">Getting location...</string>
+    <string name="ubicacion_registrada">Location recorded</string>
+
+    <string name="latitud">Latitude</string>
+    <string name="longitud">Longitude</string>
+    <string name="altitud">Altitude</string>
+    <string name="precision_horizontal">Horizontal accuracy</string>
+    <string name="fecha_ubicacion">Capture date</string>
+
+    <string name="dato_no_disponible">Not available</string>
+
+    <string name="formato_coordenada">%1$.6f°</string>
+    <string name="formato_altitud">%1$.1f m</string>
+    <string name="formato_precision">± %1$.1f m</string>
+
+    <string name="consultar_coordenadas">View coordinates</string>
+    <string name="ocultar_detalles_ubicacion">Hide details</string>
+
+    <!-- Incident views. -->
+    <string name="vista_listado">List</string>
+    <string name="vista_mapa">Map</string>
+    <string name="sin_incidencias_geolocalizadas">There are no incidents with a recorded location.</string>
+
+    <!-- Interaction with map incidents. -->
+    <string name="ver_en_mapa">View on map</string>
+    <string name="cerrar_detalles">Close details</string>
+
+    <!-- Map connection status. -->
+    <string name="mapa_sin_conexion">No Internet connection</string>
+    <string name="mapa_sin_conexion_descripcion">Some areas of the map may not be available.</string>
+    <string name="comprobar_conexion">Check connection</string>
+
+    <!-- Ambient light sensor. -->
+    <string name="iluminacion_ambiental">Ambient lighting</string>
+
+    <string name="iluminacion_baja">Low lighting</string>
+    <string name="iluminacion_normal">Normal lighting</string>
+    <string name="iluminacion_alta">High lighting</string>
+
+    <string name="sensor_iluminacion_no_disponible">Sensor unavailable</string>
+
+    <string name="descripcion_sensor_iluminacion_no_disponible">This device does not have a light sensor.</string>
+
+    <string name="sensor_iluminacion_activo">Sensor active</string>
+
+    <string name="lectura_tiempo_real">Real-time reading</string>
+
+    <string name="esperando_lectura_iluminacion">Waiting for sensor reading…</string>
+
+    <string name="formato_lux">%1$.1f lx</string>
+
+    <!-- Light sensor errors and states. -->
+
+    <string name="error_iniciar_sensor_iluminacion">Sensor startup error</string>
+
+    <string name="descripcion_error_sensor_iluminacion">The light sensor could not be started.</string>
+
+    <string name="sin_lecturas_iluminacion">No readings received</string>
+
+    <string name="descripcion_sin_lecturas_iluminacion">The sensor has not provided any measurements.</string>
+
+    <string name="sensor_iluminacion_detenido">Sensor stopped</string>
+
+    <!-- Accelerometer. -->
+
+    <string name="agitar_cambiar_prioridad">Shake the device to change the priority.</string>
+
+    <string name="acelerometro_no_disponible">Accelerometer unavailable or inactive.</string>
+
+    <string name="prioridad_cambiada_normal">Priority changed to normal.</string>
+
+    <string name="prioridad_cambiada_urgente">Priority changed to urgent.</string>
+
+</resources>
